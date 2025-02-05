@@ -1,3 +1,1 @@
-
-![Screenshot (1496)](https://github.com/user-attachments/assets/9e491389-1493-4ef4-b191-a8236464d1b7)
-Welcome to the Resturant-Management wiki!
+![](blob:https://web.whatsapp.com/b048857f-755a-4ecb-b319-f03e74c16eee)Welcome to the Resturant-Management wiki!
